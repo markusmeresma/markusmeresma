@@ -1,6 +1,6 @@
 ## Hey, I'm Markus 👋
 
-Previously a founder of VC-backed edtech and SWE @ Amazon. Now going deep in different industries and building tools around the problems I find.
+Previously a founder of VC-backed edtech and SWE intern @ Amazon. Now going deep in different industries and building tools around the problems I find.
 
 Most recently I've been helping a manufacturing company to implement a full-scale ERP system. Along the way, I've bumped into things that should work better which have inspired my current projects:
 
