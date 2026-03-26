@@ -2,8 +2,8 @@
 
 Previously a founder of VC-backed edtech and SWE intern @ Amazon. Products I built on my founder journey:
 
-- **[Stemy](https://stemy.com/)** - AI learning companion for Maths
-- **[Mentornaut](https://mentornaut.ee/)** - 1-1 private tutoring marketplace (available only in Estonian)
+- **[Stemy](https://stemy.com/)** - AI learning companion for Maths.
+- **[Mentornaut](https://mentornaut.ee/)** - 1-1 private tutoring marketplace (available only in Estonian).
 
 Now I'm going deep in different industries and building tools around the problems I find. Most recently I've been helping a manufacturing company to implement a full-scale ERP system. Along the way, I've bumped into things that should work better which have inspired my current projects:
 
