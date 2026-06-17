@@ -4,7 +4,7 @@ I co-founded a VC-backed edtech startup and spent three years building it - €2
 
 **Now:** Product Engineer @ Extery · graduating from King's College London (BSc Computer Science) in July 2026 · ex-Amazon (LLM engineering) · ex-founder ([Stemy](https://stemy.com/), [Mentornaut](https://mentornaut.ee/))
 
-### What I'm building
+### Recent projects
 
 - **[ai-coworker](https://github.com/markusmeresma/ai-coworker)** - an AI coworker that plugs into a company's stack (Odoo, Metabase, Teams) and does real operational work.
 - **[autoquote](https://github.com/markusmeresma/autoquote)** - agent swarm that reads project-spec PDFs, finds sales opportunities, and drafts Odoo quotations. Built for a real manufacturing sales workflow.
