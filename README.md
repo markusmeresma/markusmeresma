@@ -1,6 +1,6 @@
 ## Hi, I'm Markus 👋
 
-I co-founded a VC-backed edtech startup and spent three years building it - €2M raised, 10,000+ users, a team of 10 - then went back for a CS degree to build hands-on. Now I find the real problems inside the businesses I work with and ship the AI tools that solve them.
+I co-founded a VC-backed edtech startup and spent three years building it - €2M raised, 10,000+ users, a team of 10 - then went back for a CS degree to build hands-on. Now I find real problems inside the businesses I work with and ship the AI tools that solve them.
 
 **Now:** Product Engineer @ Extery · graduating from King's College London (BSc Computer Science) in July 2026 · ex-Amazon (LLM engineering) · ex-founder ([Stemy](https://stemy.com/), [Mentornaut](https://mentornaut.ee/))
 
