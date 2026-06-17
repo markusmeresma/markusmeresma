@@ -1,14 +1,12 @@
-## Hey, I'm Markus 👋
+## Hi, I'm Markus 👋
 
-Previously a founder of VC-backed edtech and SWE intern @ Amazon. Products I built on my founder journey:
+I co-founded a VC-backed edtech startup and spent three years building it — €2M raised, 10,000+ users, a team of 10 — then went back for a CS degree to build hands-on. Now I find the real problems inside the businesses I work with and ship the AI tools that solve them.
 
-- **[Stemy](https://stemy.com/)** - AI learning companion for Maths.
-- **[Mentornaut](https://mentornaut.ee/)** - 1-1 private tutoring marketplace (available only in Estonian).
+**Now:** Product Engineer @ Extery · graduating from King's College London (BSc Computer Science) in July 2026 · ex-Amazon (LLM engineering) · ex-founder ([Stemy](https://stemy.com/), [Mentornaut](https://mentornaut.ee/))
 
-Now I'm going deep in different industries and building tools around the problems I find. Most recently I've been helping a manufacturing company to implement a full-scale ERP system. Along the way, I've bumped into things that should work better which have inspired my current projects:
+### What I'm building
 
-- **[autoquote](https://github.com/markusmeresma/autoquote)** - Manufacturers still manually sift through project specs to find sales opportunities. Building an AI agent system that scans project PDFs, identifies product matches, and drafts quotations directly in Odoo.
-- **[wpml-llm-translator](https://github.com/markusmeresma/wpml-llm-translator)** - Building a human-in-the-loop translation pipeline to speed up localisation of WordPress sites.
-
-I'm also researching how different LLM reward design paradigms compare in RL environments → **[llm-reward-comparison](https://github.com/markusmeresma/llm-reward-comparison)**
-
+- **[ai-coworker](https://github.com/markusmeresma/ai-coworker)** — an AI coworker that plugs into a company's stack (Odoo, Metabase, Teams) and does real operational work.
+- **[autoquote](https://github.com/markusmeresma/autoquote)** — agent swarm that reads project-spec PDFs, finds sales opportunities, and drafts Odoo quotations. Built for a real manufacturing sales workflow.
+- **[wpml-llm-translator](https://github.com/markusmeresma/wpml-llm-translator)** — human-in-the-loop LLM pipeline for website localisation; in production translating a company site into Polish.
+- **[llm-reward-comparison](https://github.com/markusmeresma/llm-reward-comparison)** — research comparing LLM reward-design paradigms for reinforcement learning.
